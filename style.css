@@ -1,0 +1,88 @@
+body{
+    background-color: #05111C;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+}
+
+header{
+    text-align: center;
+}
+
+small{
+    font-weight: bold;
+}
+
+h2{
+    text-align: center;
+    padding: 25px;
+}
+
+.card{
+    width: 250px;
+    padding: 15px;
+    background-color: white;
+    color: black;
+    border: 5px solid crimson;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.5s;
+}
+
+.card:hover{
+    transform: translateY(-8px) scale(1.02);
+}
+
+.flex{
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: black;
+    padding: 100px;
+    border-radius: 25px;
+}
+
+main{
+    padding: 50px;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  background-color: #ccc;
+  border-radius: 34px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+input:checked + .slider {
+  background-color: #4CAF50;
+}
+
+input:checked + .slider::before {
+  transform: translateX(26px);
+}
